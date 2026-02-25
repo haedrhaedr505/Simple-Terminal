@@ -1,0 +1,19 @@
+buildscript {
+    repositories { google() }
+    dependencies { classpath 'com.android.tools.build:gradle:7.4.2' }
+}
+
+apply plugin: 'com.android.application'
+
+android {
+    compileSdk 33
+    defaultConfig {
+        applicationId "com.example.simpleterminal"
+        minSdk 21
+        targetSdk 33
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+}
